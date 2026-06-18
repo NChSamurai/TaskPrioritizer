@@ -1,0 +1,9 @@
+pydantic>=2.0.0
+numpy>=1.24.0
+pandas>=2.0.0
+PuLP>=2.7.0
+streamlit>=1.25.0
+plotly>=5.15.0
+pytest>=7.4.0
+pytest-cov>=4.1.0
+scikit-criteria>=0.8.7
